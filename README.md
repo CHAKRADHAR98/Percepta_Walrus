@@ -71,8 +71,8 @@ The pipeline spans **Python (AI/ML)** → **TypeScript (Seal SDK)** → **Move (
 
 ### **1. Clone Repository**
 ```bash
-git clone https://github.com/your-username/percepta.git
-cd percepta
+git clone https://github.com/CHAKRADHAR98/Percepta_Walrus.git
+cd Percepta_Walrus
 ```
 
 ### **2. Install Python Dependencies**
